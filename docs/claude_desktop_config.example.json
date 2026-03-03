@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "meu-parlamentar": {
+      "command": "/ABSOLUTE/PATH/meu-parlamentar/scripts/run_claude_mcp.sh",
+      "env": {
+        "CAMARA_BASE_URL": "https://dadosabertos.camara.leg.br/api/v2",
+        "SENADO_BASE_URL": "https://legis.senado.leg.br/dadosabertos",
+        "SENADO_OPENAPI_URL": "https://legis.senado.leg.br/dadosabertos/v3/api-docs",
+        "MCP_TRANSPORT": "stdio"
+      }
+    }
+  }
+}

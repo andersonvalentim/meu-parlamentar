@@ -1,0 +1,26 @@
+[project]
+name = "meu-parlamentar-mcp"
+version = "0.1.0"
+description = "MCP para consultas legislativas da Camara dos Deputados e do Senado Federal"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "meu-parlamentar" }
+]
+dependencies = [
+  "httpx>=0.27.0",
+  "mcp>=1.0.0"
+]
+
+[project.scripts]
+meu-parlamentar-mcp = "meu_parlamentar_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
